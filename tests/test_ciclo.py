@@ -1,7 +1,7 @@
 import json, sys, tempfile, unittest
 from datetime import date
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills" / "armar-ciclo" / "scripts"))
 import ciclo
 
 INI = date(2026, 11, 23)  # lunes

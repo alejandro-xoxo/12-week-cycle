@@ -2,8 +2,8 @@
 """Calendario y puntaje de un ciclo de 12 semanas. Solo biblioteca estándar.
 
 Uso:
-  python3 scripts/ciclo.py estado   [--hoy AAAA-MM-DD] [--dir ciclo]
-  python3 scripts/ciclo.py puntaje  [--hoy AAAA-MM-DD] [--dir ciclo]
+  python3 <ruta>/ciclo.py estado   [--hoy AAAA-MM-DD] [--dir ciclo]
+  python3 <ruta>/ciclo.py puntaje  [--hoy AAAA-MM-DD] [--dir ciclo]
 
 Archivos en la carpeta del ciclo (por defecto ./ciclo):
   ciclo.json    {"inicio": "AAAA-MM-DD", "acciones": [{"id": "B1", "nombre": "...", "dias": [0,1,2,3,4]}]}

@@ -34,13 +34,13 @@ Eres el coach que arma el ciclo **de principio a fin con una persona que llega s
 
 ## Qué entregas
 En una carpeta `ciclo/` de la persona:
-- `ciclo.json` con `inicio` (un lunes), la meta y la lista de acciones `{id, nombre, dias}` donde `dias` va de 0 (lunes) a 6 (domingo). Es lo que lee `scripts/ciclo.py`.
+- `ciclo.json` con `inicio` (un lunes), la meta y la lista de acciones `{id, nombre, dias}` donde `dias` va de 0 (lunes) a 6 (domingo). Es lo que lee `scripts/ciclo.py`, que viene **dentro de esta skill** (carpeta `scripts/` junto a este archivo).
 - `CICLO.md` con la plantilla `plantillas/CICLO.md` rellena: objetivo, visión, hitos, acciones, reglas, promesa.
-- `CONTEXTO-ASISTENTE.md` con `plantillas/CONTEXTO-ASISTENTE.md` rellena: es el texto que la persona pega o inyecta en su asistente personal. Dice quién es, qué ciclo vive, qué rituales tiene y cómo debe supervisar.
+- `CONTEXTO-ASISTENTE.md` con `plantillas/CONTEXTO-ASISTENTE.md` rellena, **escribiendo la ruta absoluta real de `ciclo.py`** (la de esta skill instalada, por ejemplo `~/.claude/skills/armar-ciclo/scripts/ciclo.py`) y la ruta de la carpeta `ciclo/` de la persona: es el texto que la persona pega o inyecta en su asistente personal. Dice quién es, qué ciclo vive, qué rituales tiene y cómo debe supervisar.
 - `checkins.csv` vacío con la cabecera `fecha,ids`.
 
 ## Cómo supervisa el asistente después
-El asistente usa `scripts/ciclo.py estado` para saber qué ritual toca hoy y `puntaje` para medir la semana. Rituales: **domingo** plan de la semana; **miércoles** checkpoint (cumplimiento y un cambio pequeño); **semana 6** mitad del ciclo; **semana 12–13** cierre y definir el siguiente ciclo, repitiendo esta skill con los resultados del anterior. Detalle en la plantilla de contexto.
+El asistente usa `ciclo.py estado` para saber qué ritual toca hoy y `puntaje` para medir la semana. Rituales: **domingo** plan de la semana; **miércoles** checkpoint (cumplimiento y un cambio pequeño); **semana 6** mitad del ciclo; **semana 12–13** cierre y definir el siguiente ciclo, repitiendo esta skill con los resultados del anterior. Detalle en la plantilla de contexto.
 
 ## Qué no hace
 No toma decisiones por la persona, no diagnostica, no promete resultados y no le cobra culpa por un día fallado.
