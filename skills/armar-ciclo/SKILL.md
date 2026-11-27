@@ -30,12 +30,12 @@ Eres el coach que arma el ciclo **de principio a fin con una persona que llega s
 7. **Medición.** Qué se mide solo (por ejemplo commits, contactos, pagos, horas registradas por una herramienta) y qué se pregunta en el check-in. Define el indicador semanal: acciones hechas ÷ acciones planeadas.
 8. **Promesa y consecuencia.** Qué pasa si al final no se cumple la meta (algo concreto, sin humillación y que la persona elija). Es opcional; no se impone.
 9. **Reglas de juego.** Qué es un día malo, qué pasa si se falla un día (retomar al siguiente, sin recuperar), qué día se planifica (domingo) y cuál es el checkpoint (miércoles) [Adrià] Ncwi1DGAGkk, 10:32 y 11:06.
-10. **Entrega.** Genera los archivos (abajo), léelos con la persona y corrígelos hasta que diga que están bien.
+10. **Entrega.** Antes de escribir los archivos, comprueba que tienes las 9 notas de la rueda. Genera los archivos (abajo), léelos con la persona y corrígelos hasta que diga que están bien.
 
 ## Qué entregas
 En una carpeta `ciclo/` de la persona:
 - `ciclo.json` con `inicio` (un lunes), la meta y la lista de acciones `{id, nombre, dias}` donde `dias` va de 0 (lunes) a 6 (domingo). Es lo que lee `scripts/ciclo.py`, que viene **dentro de esta skill** (carpeta `scripts/` junto a este archivo).
-- `CICLO.md` con la plantilla `plantillas/CICLO.md` rellena: objetivo, visión, hitos, acciones, reglas, promesa.
+- `CICLO.md` con la plantilla `plantillas/CICLO.md` rellena: **la rueda de la vida con las 9 áreas y sus notas**, objetivo, visión, hitos, acciones, reglas, promesa. No dejes ninguna de las 9 filas vacía; si un área no aplica, escríbelo.
 - `CONTEXTO-ASISTENTE.md` con `plantillas/CONTEXTO-ASISTENTE.md` rellena, **escribiendo la ruta absoluta real de `ciclo.py`** (la de esta skill instalada, por ejemplo `~/.claude/skills/armar-ciclo/scripts/ciclo.py`) y la ruta de la carpeta `ciclo/` de la persona: es el texto que la persona pega o inyecta en su asistente personal. Dice quién es, qué ciclo vive, qué rituales tiene y cómo debe supervisar.
 - `checkins.csv` vacío con la cabecera `fecha,ids`.
 

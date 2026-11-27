@@ -1,6 +1,20 @@
 # Ciclo de 12 semanas: {{nombre}}
 - **Inicio (lunes):** {{inicio}}   **Fin (domingo semana 12):** {{fin}}   **Cierre (semana 13):** {{semana13}}
 
+## Rueda de la vida al empezar (del 1 al 10, las 9 áreas)
+| Categoría | Área | Nota |
+|---|---|---|
+| Trabajo | Crecimiento | {{n_crecimiento}} |
+| Trabajo | Propósito | {{n_proposito}} |
+| Trabajo | Dinero | {{n_dinero}} |
+| Relaciones | Amor o romance | {{n_amor}} |
+| Relaciones | Familia | {{n_familia}} |
+| Relaciones | Amigos | {{n_amigos}} |
+| Salud | Mente | {{n_mente}} |
+| Salud | Cuerpo | {{n_cuerpo}} |
+| Salud | Alma | {{n_alma}} |
+Más baja: {{area_mas_baja}}. La que más me importa: {{area_mas_importante}}. Si no coinciden, es la incoherencia que hay que mirar.
+
 ## Para qué (visión y antivisión)
 - Visión a 3 años: {{vision}}
 - Si nada cambia: {{antivision}}
