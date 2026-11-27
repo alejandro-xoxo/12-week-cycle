@@ -62,11 +62,17 @@ def cargar(carpeta: Path):
     f = carpeta / "ciclo.json"
     if not f.exists():
         sys.exit(f"No encuentro ciclo.json en {carpeta}. Usa --dir con la carpeta del ciclo.")
-    cfg = json.loads(f.read_text(encoding="utf-8"))
-    inicio = date.fromisoformat(cfg["inicio"])
+    try:
+        cfg = json.loads(f.read_text(encoding="utf-8"))
+        inicio = date.fromisoformat(cfg["inicio"])
+    except (ValueError, KeyError) as e:
+        sys.exit(f"ciclo.json inválido: {e}")
     if inicio.weekday() != 0:
         sys.exit("ciclo.json: «inicio» debe ser un lunes.")
     conocidos = {a["id"].upper() for a in cfg["acciones"]}
+    for a in cfg["acciones"]:
+        if any(d not in range(7) for d in a["dias"]):
+            sys.exit(f"ciclo.json: la acción {a['id']} tiene días fuera de 0 a 6.")
     chk = {}
     g = carpeta / "checkins.csv"
     if g.exists():

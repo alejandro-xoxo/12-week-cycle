@@ -72,6 +72,19 @@ class T(unittest.TestCase):
                 ciclo.cargar(d2)
             self.assertIn("lunes", str(e2.exception))
 
+    def test_dias_fuera_de_rango_y_json_malo(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "ciclo.json").write_text(json.dumps({"inicio": "2026-11-23",
+                "acciones": [{"id": "A", "nombre": "x", "dias": [0, 9]}]}))
+            with self.assertRaises(SystemExit) as e:
+                ciclo.cargar(d)
+            self.assertIn("fuera de 0 a 6", str(e.exception))
+            (d / "ciclo.json").write_text(json.dumps({"inicio": "no-es-fecha", "acciones": []}))
+            with self.assertRaises(SystemExit) as e2:
+                ciclo.cargar(d)
+            self.assertIn("inválido", str(e2.exception))
+
 
 if __name__ == "__main__":
     unittest.main()
