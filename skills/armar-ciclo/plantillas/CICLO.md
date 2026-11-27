@@ -13,7 +13,10 @@
 | Salud | Mente | {{n_mente}} |
 | Salud | Cuerpo | {{n_cuerpo}} |
 | Salud | Alma | {{n_alma}} |
-Más baja: {{area_mas_baja}}. La que más me importa: {{area_mas_importante}}. Si no coinciden, es la incoherencia que hay que mirar.
+Cada nota es del 1 al 10 o «no aplica». Más baja: {{area_mas_baja}}. La que más me importa: {{area_mas_importante}}. Si no coinciden, es la incoherencia que hay que mirar.
+
+## Mi tiempo
+Horas libres por día: {{horas_libres}} · horas útiles: {{horas_utiles}} · fines de semana: {{fin_de_semana}} · día de planificar: {{dia_plan}}
 
 ## Para qué (visión y antivisión)
 - Visión a 3 años: {{vision}}
@@ -37,6 +40,9 @@ Más baja: {{area_mas_baja}}. La que más me importa: {{area_mas_importante}}. S
 
 ## Hábitos
 {{habitos}}
+
+## Aparcadas (revisar en la semana 13)
+{{aparcadas}}
 
 ## Reglas
 - Día malo: {{dia_malo}}. Si falla un día, el siguiente arranca igual; no se repone.
