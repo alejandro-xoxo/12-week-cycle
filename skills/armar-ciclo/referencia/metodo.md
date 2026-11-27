@@ -8,7 +8,7 @@ Este repositorio no es de Adrià Solà Pastor ni está afiliado a él; usa ideas
 - **Sistema de acción:** después del objetivo, un sistema que se cumple cada día — [06:39](https://www.youtube.com/watch?v=hzjMrT9pOug&t=399s).
 - **Acciones semanales con día y hora, bloqueadas** «de forma religiosa» — [19:03](https://www.youtube.com/watch?v=952PWk2Z7-s&t=1143s); hábitos que transforman la identidad — [19:36](https://www.youtube.com/watch?v=952PWk2Z7-s&t=1176s); traqueo — [21:47](https://www.youtube.com/watch?v=952PWk2Z7-s&t=1307s).
 - **Planificar el domingo y checkpoint el miércoles:** [10:32](https://www.youtube.com/watch?v=Ncwi1DGAGkk&t=632s) y [11:06](https://www.youtube.com/watch?v=Ncwi1DGAGkk&t=666s).
-- **Rueda de la vida:** [02:10](https://www.youtube.com/watch?v=952PWk2Z7-s&t=130s).
+- **Rueda de la vida:** auditoría anual de dónde vienes, [02:10](https://www.youtube.com/watch?v=952PWk2Z7-s&t=130s). Tres categorías con tres subcategorías cada una: trabajo (crecimiento, propósito, dinero), relaciones (amor o romance, familia, amigos) y salud (mente, cuerpo, alma), cada una del 1 al 10, [02:44](https://www.youtube.com/watch?v=952PWk2Z7-s&t=164s). Qué pasa si lo más importante tiene la peor nota: [03:50](https://www.youtube.com/watch?v=952PWk2Z7-s&t=230s).
 
 ## [fuera del canal]
 - Semana 13 de cierre, umbral de cumplimiento del 85 %, reunión semanal de rendición y 1 a 3 metas por ciclo: son del libro *The 12 Week Year* (Brian Moran y Michael Lennington), no de Adrià.
